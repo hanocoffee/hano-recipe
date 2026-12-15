@@ -350,6 +350,7 @@
 
   <nav class="recipe-nav">
     <button class="nav-btn active" onclick="showRecipe('smores', this)">スモアクッキー</button>
+    <button class="nav-btn" onclick="showRecipe('goma', this)">ゴマきな粉クッキー</button>
   </nav>
 
   <!-- スモアクッキー -->
@@ -464,6 +465,90 @@
     </div>
 
   </div><!-- /recipe-smores -->
+
+  <!-- ゴマきな粉クッキー -->
+  <div id="recipe-goma" style="display:none;">
+
+    <div class="recipe-header">
+      <div>
+        <div class="recipe-no">Cookie No. 02</div>
+        <div class="recipe-title">Sesame Kinako Cookie</div>
+        <div class="recipe-title-ja">ゴマきな粉クッキー</div>
+      </div>
+      <div class="recipe-meta">
+        <div class="meta-item">
+          <span class="meta-label">Yield</span>
+          <span class="meta-value">16枚</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Temp</span>
+          <span class="meta-value">180℃</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Time</span>
+          <span class="meta-value">15分</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ingredients-section">
+      <div class="section-title">Ingredients</div>
+
+      <div class="ingredient-group-label">液体</div>
+      <table class="ingredients-table">
+        <tbody>
+          <tr><td>米油</td><td>150</td><td class="unit">g</td></tr>
+          <tr><td>牛乳</td><td>120</td><td class="unit">g</td></tr>
+        </tbody>
+      </table>
+
+      <div class="ingredient-group-label">甘味・塩</div>
+      <table class="ingredients-table">
+        <tbody>
+          <tr><td>きび糖</td><td>270</td><td class="unit">g</td></tr>
+          <tr><td>塩</td><td>3</td><td class="unit">g</td></tr>
+        </tbody>
+      </table>
+
+      <div class="ingredient-group-label">粉類</div>
+      <table class="ingredients-table">
+        <tbody>
+          <tr><td>薄力粉</td><td>290</td><td class="unit">g</td></tr>
+          <tr><td>強力粉</td><td>130</td><td class="unit">g</td></tr>
+          <tr><td>きな粉</td><td>25</td><td class="unit">g</td></tr>
+          <tr><td>ベーキングパウダー</td><td>4</td><td class="unit">g</td></tr>
+          <tr><td>重曹</td><td>2</td><td class="unit">g</td></tr>
+        </tbody>
+      </table>
+
+      <div class="ingredient-group-label">mix-in</div>
+      <table class="ingredients-table">
+        <tbody>
+          <tr><td>黒ごま</td><td>60</td><td class="unit">g</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="steps-section">
+      <div class="section-title">Method</div>
+      <div class="step-item"><div class="step-number">01</div><div class="step-text">オーブンを180℃に予熱する</div></div>
+      <div class="step-item"><div class="step-number">02</div><div class="step-text">米油と牛乳を混ぜる</div></div>
+      <div class="step-item"><div class="step-number">03</div><div class="step-text">きび糖・きな粉・塩を加えて混ぜる</div></div>
+      <div class="step-item"><div class="step-number">04</div><div class="step-text">薄力粉・強力粉・ベーキングパウダー・重曹・黒ごまを加え、手袋をつけて手で混ぜる</div></div>
+      <div class="step-item"><div class="step-number">05</div><div class="step-text">生地を1個約66gずつ16個に分けて丸め、クッキングシートを敷いた天板に千鳥配置で並べる</div></div>
+      <div class="step-item"><div class="step-number">06</div><div class="step-text">180℃のオーブンで15分焼く</div></div>
+    </div>
+
+    <div class="memo-section">
+      <div class="section-title">Notes</div>
+      <div class="memo-content">
+        スモアクッキー生地のココアをきな粉に置き換えたもの。マシュマロ・チョコチップは入れない<br>
+        黒ごまは生地の中に混ぜ込む（周りにまぶすと焦げるため）<br>
+        アレルゲン：小麦・乳成分・大豆・ごま
+      </div>
+    </div>
+
+  </div><!-- /recipe-goma -->
 
   <script>
     function showRecipe(id, btn) {
